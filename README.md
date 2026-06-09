@@ -11,7 +11,7 @@ Notes:
 - Mandatory Disclosure Google Drive links are preserved in `script.js` and should be treated as compliance-critical.
 - The contact form uses FormSubmit and may require first-time email verification.
 - Images are organized by page/section under `assets/images`.
-- `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `404.html`, and `thank-you.html` are included for GitHub Pages deployment.
+- `.nojekyll`, `robots.txt`, `sitemap.xml`, `404.html`, and `thank-you.html` are included for GitHub Pages deployment.
 
 Deployment:
 1. Push the contents of this folder to the GitHub Pages repository.
